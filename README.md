@@ -218,6 +218,6 @@ Ultimately, the choice of an HTTP client library will depend on the specific nee
 
 It's worth noting that HTTPX and AIOHTTP are not the only options for making HTTP requests in Python. Many other libraries are available, each with its own features and trade-offs. Some other popular choices include http.client, urllib3, and httplib2.
 
-Also, if you would like to try an all-in-one web scraping solution, check our [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=httpx-vs-requests-vs-aiohttp&groupid=877) to gather real-time public information from most websites. Claim your **7-day free trial** and see for yourself whether it fits your needs.
+Also, if you would like to try an all-in-one web scraping solution, check our [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=httpx-vs-requests-vs-aiohttp&groupid=877) to gather real-time public information from most websites. To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 
